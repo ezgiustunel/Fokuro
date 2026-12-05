@@ -10,7 +10,7 @@ final class InterstitialAdService {
 
     // Test ID — replace before release
     // Real format: ca-app-pub-XXXXXXXXXXXXXXXX/NNNNNNNNNN
-    private let adUnitID = "ca-app-pub-3940256099942544/4411468910"
+    private let adUnitID = "ca-app-pub-1729511345070865/5332824510"
 
     private(set) var isAdReady = false
 
